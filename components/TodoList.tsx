@@ -13,6 +13,23 @@ import { CalendarHeartIcon } from "lucide-react";
 import { format } from "date-fns";
 import { Calendar } from "@/components/ui/calendar";
 
+const todoItems = [
+  { id: "todo1", text: "Lum dolor sit amet conse" },
+  { id: "todo2", text: "Lum dolor sit amet conse" },
+  { id: "todo3", text: "Lum dolor sit amet conse" },
+  { id: "todo4", text: "Lum dolor sit amet conse" },
+  { id: "todo5", text: "Lum dolor sit amet conse" },
+  { id: "todo6", text: "Lum dolor sit amet conse" },
+  { id: "todo7", text: "Lum dolor sit amet conse" },
+  { id: "todo8", text: "Lum dolor sit amet conse" },
+  { id: "todo9", text: "Lum dolor sit amet conse" },
+  { id: "todo10", text: "Lum dolor sit amet conse" },
+  { id: "todo11", text: "Lum dolor sit amet conse" },
+  { id: "todo12", text: "Lum dolor sit amet conse" },
+  { id: "todo13", text: "Lum dolor sit amet conse" },
+  { id: "todo14", text: "Lum dolor sit amet conse" },
+];
+
 const TodoList = () => {
   const [date, setDate] = useState<Date | undefined>(new Date());
   const [open, setOpen] = useState(false);
@@ -43,146 +60,16 @@ const TodoList = () => {
       {/* List */}
       <ScrollArea className="max-h-[400px] mt-10 overflow-y-auto p-4 ">
         <div className="flex flex-col gap-4">
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>{" "}
-          {/* List Item */}
-          <Card className="p-4">
-            <div className="flex items-center gap-1  ">
-              <Checkbox checked id="todo1" />
-              <label htmlFor="todo1" className="text-sm text-muted-foreground">
-                {" "}
-                Lum dolor sit amet conse
-              </label>
-            </div>{" "}
-          </Card>
+          {todoItems.map((item) => (
+            <Card key={item.id} className="p-4">
+              <div className="flex items-center gap-1">
+                <Checkbox checked id={item.id} />
+                <label htmlFor={item.id} className="text-sm text-muted-foreground">
+                  {item.text}
+                </label>
+              </div>
+            </Card>
+          ))}
         </div>
       </ScrollArea>
     </div>

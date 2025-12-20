@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "K-Trend Dashboard",
-  description: "This dashboard designed for tracking and alaysis every thing about the K-Trend brand",
+  description: "This dashboard designed for tracking and analysis every thing about the K-Trend brand",
 };
 
 export default async function RootLayout({
