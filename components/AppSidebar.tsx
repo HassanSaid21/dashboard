@@ -211,14 +211,14 @@ const AppSidebar = () => {
               <DropdownMenuTrigger asChild>
                 <SidebarMenuButton>
                   <User2 />
-                  John Doe
+                  Hassan Said
                   <ChevronUp className="ml-auto" />
                 </SidebarMenuButton>
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end">
                 <DropdownMenuItem>
                   <User />
-                  Account
+                  <Link href="/users/1"> Account</Link>
                 </DropdownMenuItem>
                 <DropdownMenuItem>
                   <Settings />
