@@ -12,6 +12,7 @@ import { Button } from "@/components/ui/button";
 import {
   Form,
   FormControl,
+  FormDescription,
   FormField,
   FormItem,
   FormLabel,
@@ -27,16 +28,16 @@ import {
 } from "@/components/ui/select"
 
 const formSchema = z.object({
-  username: z.string().min(5).trim(),
+  fullName: z.string().min(5).trim(),
   email: z.email({ error: "invalid email address" }),
   phone: z
     .string({ error: "invaild number" })
     .min(10, { error: "phone number must be at least 10 numbers" })
     .max(15, { error: "phone number must be at  most 15 numbers" }),
-  location: z
+  address: z
     .string()
-    .min(2, { error: "location must be at least two characters" }),
-  role: z.enum(["admin", "user"]),
+    .min(2, { error: "address must be at least two characters" }),
+  city: z.string().min(2,{error:"city must be at least two characters"}),
   // displayName: z.string().min(5),
 });
 
@@ -45,11 +46,11 @@ const EditUser = () => {
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
-      username: "karim.said",
+      fullName: "karim said",
       email: "karimsaid@x.com",
       phone: "01999203835",
-      location: "cairo",
-      role: "admin",
+      address: "123 Main street",
+      city: "New York",
     },
   });
 
@@ -67,14 +68,16 @@ const EditUser = () => {
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
               <FormField
                 control={form.control}
-                name="username"
+                name="fullName"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Username</FormLabel>
+                    <FormLabel>Full Name</FormLabel>
                     <FormControl>
                       <Input {...field} />
                     </FormControl>
-
+                     <FormDescription>
+                      Enter user Full Name
+                     </FormDescription>
                     <FormMessage />
                   </FormItem>
                 )}
@@ -89,7 +92,9 @@ const EditUser = () => {
                     <FormControl>
                       <Input {...field} />
                     </FormControl>
-
+                    <FormDescription>
+                      only admins can see your email
+                    </FormDescription>
                     <FormMessage />
                   </FormItem>
                 )}
@@ -104,7 +109,9 @@ const EditUser = () => {
                     <FormControl>
                       <Input {...field} />
                     </FormControl>
-
+                    <FormDescription>
+                      only admin can see your phone (optional)
+                    </FormDescription>
                     <FormMessage />
                   </FormItem>
                 )}
@@ -112,14 +119,16 @@ const EditUser = () => {
 
               <FormField
                 control={form.control}
-                name="location"
+                name="address"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Location</FormLabel>
+                    <FormLabel>Address</FormLabel>
                     <FormControl>
                       <Input {...field} />
                     </FormControl>
-
+                    <FormDescription>
+                      Enter user address (optional)
+                    </FormDescription>
                     <FormMessage />
                   </FormItem>
                 )}
@@ -127,28 +136,19 @@ const EditUser = () => {
 
               <FormField
                 control={form.control}
-                name="role"
+                name="city"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Role</FormLabel>
+                    <FormLabel>City</FormLabel>
                     <FormControl>
                     
-                    <Select onValueChange={field.onChange} defaultValue={field.value}>
-                <FormControl>
-                  <SelectTrigger>
-                    <SelectValue placeholder="Select a verified email to display" />
-                  </SelectTrigger>
-                </FormControl>
-                <SelectContent>
-                  <SelectItem value="admin">Admin</SelectItem>
-                  <SelectItem value="user">User</SelectItem>
-                
-                </SelectContent>
-              </Select>
+                    <Input {...field}/>
 
 
                     </FormControl>
-
+                    <FormDescription>
+                      Enter user city 
+                    </FormDescription>
                     <FormMessage />
                   </FormItem>
                 )}

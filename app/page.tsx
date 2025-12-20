@@ -11,7 +11,7 @@ export default function Home() {
         <AppBarChart />
       </div>
       <div className="bg-primary-foreground rounded-lg p-4  ">
-        <CardList title="latestTransactions" />
+        <CardList title="Latest Transactions" />
       </div>
       <div className="bg-primary-foreground rounded-lg p-4 ">
         <AppPieChart />
@@ -23,7 +23,7 @@ export default function Home() {
         <AppAreaChart />
       </div>
       <div className="bg-primary-foreground rounded-lg p-4 ">
-        <CardList title="popularContent" />
+        <CardList title="Popular Content" />
       </div>
     </div>
   );

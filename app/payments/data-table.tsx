@@ -21,6 +21,8 @@ import {
 // import { Button } from "@/components/ui/button";
 import { DataTablePagination } from "@/components/TablePagination";
 import React from "react";
+import { Button } from "@/components/ui/button";
+import { Trash } from "lucide-react";
 
 interface DataTableProps<TData, TValue> {
   columns: ColumnDef<TData, TValue>[];
@@ -32,7 +34,7 @@ export function DataTable<TData, TValue>({
   data,
 }: DataTableProps<TData, TValue>) {
   const [sorting, setSorting] = React.useState<SortingState>([]);
-  const [rowSelection, setRowSelection] = React.useState({})
+  const [rowSelection, setRowSelection] = React.useState({});
 
   const table = useReactTable({
     data,
@@ -44,12 +46,21 @@ export function DataTable<TData, TValue>({
     onRowSelectionChange: setRowSelection,
     state: {
       sorting,
-      rowSelection
+      rowSelection,
     },
   });
 
   return (
     <div className="overflow-hidden rounded-md border space-y-4">
+      {Object.keys(rowSelection).length > 0 && (
+        <div className="flex justify-end">
+          <Button className="bg-red-500  rounded-md cursor-pointer text-sm text-white px-4 py-2 flex items-center gap-2 hover:bg-red-400"
+             onClick={()=>console.log(table)}>
+            <Trash className="w-4 h-4" />
+            Delete Payment(s)
+          </Button>
+        </div>
+      )}
       <Table>
         <TableHeader>
           {table.getHeaderGroups().map((headerGroup) => (

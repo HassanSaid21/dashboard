@@ -8,253 +8,313 @@ async function getData(): Promise<Payment[]> {
       id: "728ed521",
       amount: 134,
       status: "pending",
-      username: "John Doe",
+      fullName: "John Doe",
       email: "johndoe@gmail.com",
+      userId :'12'
+
     },
     {
       id: "728ed522",
       amount: 124,
       status: "success",
-      username: "Jane Doe",
+      fullName: "Jane Doe",
       email: "janedoe@gmail.com",
+      userId :'14'
     },
     {
       id: "728ed523",
       amount: 167,
       status: "success",
-      username: "Mike Galloway",
+      userId :'13' ,
+      fullName: "Mike Galloway",
       email: "mikegalloway@gmail.com",
     },
     {
       id: "728ed524",
       amount: 156,
       status: "failed",
-      username: "Minerva Robinson",
+      fullName: "Minerva Robinson",
       email: "minerbarobinson@gmail.com",
+      userId :'15'
     },
     {
       id: "728ed525",
       amount: 145,
+      userId :'16',
       status: "success",
-      username: "Mable Clayton",
+      fullName: "Mable Clayton",
       email: "mableclayton@gmail.com",
     },
     {
       id: "728ed526",
       amount: 189,
+      userId :'17' ,
       status: "pending",
-      username: "Nathan McDaniel",
+      fullName: "Nathan McDaniel",
       email: "nathanmcdaniel@gmail.com",
     },
     {
       id: "728ed527",
       amount: 178,
       status: "success",
-      username: "Myrtie Lamb",
+      fullName: "Myrtie Lamb",
       email: "myrtielamb@gmail.com",
+      userId :'18'
     },
     {
       id: "728ed528",
       amount: 190,
       status: "success",
-      username: "Leona Bryant",
+      fullName: "Leona Bryant",
       email: "leonabryant@gmail.com",
+      userId :'19'
     },
     {
       id: "728ed529",
       amount: 134,
       status: "failed",
-      username: "Aaron Willis",
+      fullName: "Aaron Willis",
       email: "aaronwillis@gmail.com",
+      userId :'20'
     },
     {
       id: "728ed52a",
       amount: 543,
       status: "success",
-      username: "Joel Keller",
+      fullName: "Joel Keller",
       email: "joelkeller@gmail.com",
+      userId :'21'
     },
     {
       id: "728ed52b",
       amount: 234,
       status: "pending",
-      username: "Daniel Ellis",
+      fullName: "Daniel Ellis",
       email: "danielellis@gmail.com",
+      
+        userId :'22'
     },
     {
       id: "728ed52c",
       amount: 345,
       status: "success",
-      username: "Gordon Kennedy",
+      fullName: "Gordon Kennedy",
       email: "gordonkennedy@gmail.com",
+      userId :'23'
     },
     {
       id: "728ed52d",
       amount: 335,
       status: "failed",
-      username: "Emily Hoffman",
+      fullName: "Emily Hoffman",
       email: "emilyhoffman@gmail.com",
+      userId :'24'
     },
     {
       id: "728ed52e",
       amount: 664,
       status: "pending",
-      username: "Jeffery Garrett",
+      fullName: "Jeffery Garrett",
       email: "jefferygarrett@gmail.com",
+      userId :'25'
     },
     {
       id: "728ed52f",
       amount: 332,
       status: "success",
-      username: "Ralph Baker",
+      fullName: "Ralph Baker",
       email: "ralphbaker@gmail.com",
+      userId :'26'
+
     },
     {
       id: "728ed52g",
       amount: 413,
       status: "failed",
-      username: "Seth Fields",
+      fullName: "Seth Fields",
       email: "sethfields@gmail.com",
+      userId :'27'
+
     },
     {
       id: "728ed52h",
       amount: 345,
       status: "pending",
-      username: "Julia Webb",
+      fullName: "Julia Webb",
       email: "juliawebb@gmail.com",
+      userId :'28'
+
     },
     {
       id: "728ed52i",
       amount: 754,
       status: "success",
-      username: "Gary Banks",
+      fullName: "Gary Banks",
       email: "garybanks@gmail.com",
+      userId :'29'
+
     },
     {
       id: "728ed52j",
       amount: 643,
       status: "failed",
-      username: "Flora Chambers",
+      fullName: "Flora Chambers",
       email: "florachambers@gmail.com",
+      userId :'30'
+
     },
     {
       id: "728ed52k",
       amount: 543,
       status: "pending",
-      username: "Steve Hanson",
+      fullName: "Steve Hanson",
       email: "stevehanson@gmail.com",
+      userId :'31'
+      
     },
     {
       id: "728ed52l",
       amount: 324,
       status: "success",
-      username: "Lola Robinson",
+      fullName: "Lola Robinson",
       email: "lolarobinson@gmail.com",
+      userId :'32'
+
     },
     {
       id: "728ed52m",
       amount: 123,
       status: "pending",
-      username: "Ethel Waters",
+      fullName: "Ethel Waters",
       email: "ethelwaters@gmail.com",
+      userId :'33'
+
     },
     {
       id: "728ed52n",
       amount: 422,
       status: "failed",
-      username: "Grace Edwards",
+      fullName: "Grace Edwards",
       email: "graceedwards@gmail.com",
+      userId :'34'
+
     },
     {
       id: "728ed52o",
       amount: 712,
       status: "success",
-      username: "Sallie Wong",
+      fullName: "Sallie Wong",
       email: "salliewong@gmail.com",
+      userId :'35'
+
     },
     {
       id: "728ed52p",
       amount: 360,
       status: "success",
-      username: "Bryan Gutierrez",
+      fullName: "Bryan Gutierrez",
       email: "bryangutierrez@gmail.com",
+      userId :'36'
+
     },
     {
       id: "728ed52q",
       amount: 454,
       status: "pending",
-      username: "Erik Rice",
+      fullName: "Erik Rice",
       email: "erikrice@gmail.com",
+      userId :'37'
+
     },
     {
       id: "728ed52r",
       amount: 382,
       status: "success",
-      username: "Jordan Atkins",
+      fullName: "Jordan Atkins",
       email: "jordanatkins@gmail.com",
+      userId :'38'
+
     },
     {
       id: "728ed52s",
       amount: 328,
       status: "failed",
-      username: "Bill Brewer",
+      fullName: "Bill Brewer",
       email: "billbrewer@gmail.com",
+      userId :'39'
+
     },
     {
       id: "728ed52t",
       amount: 250,
       status: "success",
-      username: "Edwin Morris",
+      fullName: "Edwin Morris",
       email: "edwinmorris@gmail.com",
+      userId :'40'
+
     },
     {
       id: "728ed52u",
       amount: 658,
       status: "success",
-      username: "Harold Becker",
+      fullName: "Harold Becker",
       email: "haroldbecker@gmail.com",
+      userId :'41'
+
     },
     {
       id: "728ed52v",
       amount: 691,
       status: "success",
-      username: "Hannah Rodriguez",
+      fullName: "Hannah Rodriguez",
       email: "hannahrodriguez@gmail.com",
+      userId :'42'
+
     },
     {
       id: "728ed52w",
       amount: 969,
       status: "success",
-      username: "Zachary Beck",
+      fullName: "Zachary Beck",
       email: "zacharybeck@gmail.com",
+      userId :'43'
+
     },
     {
       id: "728ed52x",
       amount: 617,
       status: "failed",
-      username: "Frances Potter",
+      fullName: "Frances Potter",
       email: "francespotter@gmail.com",
+      userId :'44'
+
     },
     {
       id: "728ed52y",
       amount: 173,
       status: "success",
-      username: "Raymond Murray",
+      fullName: "Raymond Murray",
       email: "raymondmurray@gmail.com",
+      userId :'45'
+
     },
     {
       id: "728ed52z",
       amount: 843,
       status: "success",
-      username: "Adam Sherman",
+      fullName: "Adam Sherman",
       email: "adamsherman@gmail.com",
+      userId :'46'
+
     },
     {
       id: "728ed521f",
       amount: 914,
       status: "pending",
-      username: "Anne Cruz",
+      fullName: "Anne Cruz",
       email: "annecruz@gmail.com",
+      userId :'47'
+
     },
   ];
 }
@@ -267,6 +327,7 @@ export default async function DemoPage() {
       <div className="mb-6 px-4 py-2 bg-secondary rounded-md">
       <h1 className="font-semibold">All Payments</h1>
     </div>
-      <DataTable columns={columns} data={data} /></div>
+      <DataTable columns={columns} data={data} />
+      </div>
   )
 }

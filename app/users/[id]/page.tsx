@@ -1,9 +1,7 @@
 
 import AppLineChart from "@/components/AppLineChart";
-import CardList from "@/components/CardList";
 import EditUser from "@/components/EditUser";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { Badge } from "@/components/ui/badge";
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -21,22 +19,21 @@ import {
 import { Progress } from "@/components/ui/progress";
 import { Sheet, SheetTrigger } from "@/components/ui/sheet";
 import { BadgeCheck, Candy, Citrus, Shield } from "lucide-react";
-import { Metadata } from "next";
 
-type Props = {
-  params: { id: string };
-};
+// type Props = {
+//   params: { id: string };
+// };
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const product = await fetch(`https://api.example.com/products/${params.id}`).then((res) =>
-    res.json()
-  );
+// export async function generateMetadata({ params }: Props): Promise<Metadata> {
+//   const product = await fetch(`https://api.example.com/products/${params.id}`).then((res) =>
+//     res.json()
+//   );
 
-  return {
-    title: `${product.name} |  Page`,
-    description: product.description,
-  };
-}
+//   return {
+//     title: `${product.name} |  Page`,
+//     description: product.description,
+//   };
+// }
 
 
 const SingleUserPage = () => {
@@ -123,6 +120,23 @@ const SingleUserPage = () => {
               </HoverCard>
             </div>
           </div>
+            {/* USER CARD CONTAINER */}
+            <div className="bg-primary-foreground rounded-lg p-4 space-y-2">
+          <div className="flex items-center gap-2">
+             <Avatar className="size-12">
+              <AvatarImage  src="https://github.com/shadcn.png" />
+            
+              <AvatarFallback>
+                    KS
+              </AvatarFallback>
+             </Avatar>
+                <h1 className="text-xl font-semibold">karim Said</h1>
+             </div>
+             <p className="text-muted-foreground text-sm">
+             Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, dolore.
+             Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, dolore.
+             </p>
+          </div>
           {/* INFORMATION CONTAINER */}
           <div className="bg-primary-foreground rounded-lg p-4">
             <div className="flex items-center justify-between">
@@ -143,8 +157,8 @@ const SingleUserPage = () => {
                 <Progress value={66} />
               </div>
               <div className="flex items-center gap-2">
-                <span className="font-bold">Username:</span>
-                <span>John.Doe</span>
+                <span className="font-bold">Full Name:</span>
+                <span>John Doe</span>
               </div>{" "}
               <div className="flex items-center gap-2">
                 <span className="font-bold">Email:</span>
@@ -155,12 +169,12 @@ const SingleUserPage = () => {
                 <span>+20 112223322</span>
               </div>{" "}
               <div className="flex items-center gap-2">
-                <span className="font-bold">Location:</span>
-                <span>Cairo</span>
+                <span className="font-bold">Address:</span>
+                <span>123 Main st</span>
               </div>{" "}
               <div className="flex items-center gap-2">
-                <span className="font-bold">Role:</span>
-                <Badge>Admin</Badge>
+                <span className="font-bold">City:</span>
+                <span>New York</span>
               </div>
             </div>
             <p className="text-sm text-muted-foreground mt-4">
@@ -168,30 +182,11 @@ const SingleUserPage = () => {
               Joined on 2025.01.01
             </p>
           </div>
-          {/* CARD LIST CONTAINER */}
-          <div className="bg-primary-foreground rounded-lg p-4">
-            <CardList title="Recent Transactions" />
-          </div>
+        
         </div>
         {/* Right */}
         <div className="w-full xl:w-2/3 space-y-6">
-          {/* USER CARD CONTAINER */}
-          <div className="bg-primary-foreground rounded-lg p-4 space-y-2">
-          <div className="flex items-center gap-2">
-             <Avatar className="size-12">
-              <AvatarImage  src="https://github.com/shadcn.png" />
-            
-              <AvatarFallback>
-                    KS
-              </AvatarFallback>
-             </Avatar>
-                <h1 className="text-xl font-semibold">karim Said</h1>
-             </div>
-             <p className="text-muted-foreground text-sm">
-             Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, dolore.
-             Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, dolore.
-             </p>
-          </div>
+        
           {/* CHART CONTAINER */}
           <div className="bg-primary-foreground rounded-lg p-4 space-y-2">
             <h1 className="text-xl font-semibold mb-6">User Activities</h1>
