@@ -23,15 +23,15 @@ import { Input } from "@/components/ui/input";
 
 const formSchema = z.object({
   fullName: z.string().min(5).trim(),
-  email: z.email({ error: "invalid email address" }),
+  email: z.string().email({ message: "Invalid email address" }),
   phone: z
-    .string({ error: "invaild number" })
-    .min(10, { error: "phone number must be at least 10 numbers" })
-    .max(15, { error: "phone number must be at  most 15 numbers" }),
+    .string({ message: "Invalid number" })
+    .min(10, { message: "Phone number must be at least 10 numbers" })
+    .max(15, { message: "Phone number must be at most 15 numbers" }),
   address: z
     .string()
-    .min(2, { error: "address must be at least two characters" }),
-  city: z.string().min(2,{error:"city must be at least two characters"}),
+    .min(2, { message: "Address must be at least two characters" }),
+  city: z.string().min(2,{message:"City must be at least two characters"}),
   // displayName: z.string().min(5),
 });
 

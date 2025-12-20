@@ -1,6 +1,6 @@
 # K-Trend Dashboard
 
-A modern, responsive dashboard application built with Next.js 15, React 19, and ShadCN UI components. This project showcases a comprehensive admin dashboard with data visualization, user management, and payment tracking capabilities.
+A modern, responsive dashboard application built with Next.js 15, React 19, and ShadCN UI components. This project showcases a comprehensive admin dashboard with data visualization, user management, payment tracking, and product management capabilities.
 
 ## 🚀 Features
 
@@ -203,7 +203,15 @@ To connect to real APIs:
 - `npm run dev` - Start development server with Turbopack
 - `npm run build` - Build for production with Turbopack
 - `npm run start` - Start production server
-- `npm run lint` - Run ESLint
+- `npm run lint` - Run ESLint to check for code issues
+
+## 🐛 Bug Fixes
+
+This version includes fixes for:
+- **TodoList Component**: Fixed duplicate ID issue where all checkboxes shared `id="todo1"`, now using unique IDs
+- **Form Validation**: Corrected Zod email validation from `z.email()` to `z.string().email()`
+- **Typo Fixes**: Fixed metadata description typo ("alaysis" → "analysis")
+- **Error Messages**: Updated Zod error messages to use `message` property instead of `error`
 
 ## 🎯 Key Features Explained
 
@@ -230,15 +238,41 @@ To connect to real APIs:
 
 ## 🤝 Contributing
 
+Contributions are welcome! Here's how you can help:
+
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+3. Make your changes and test them thoroughly
+4. Commit your changes (`git commit -m 'Add amazing feature'`)
+5. Push to the branch (`git push origin feature/amazing-feature`)
+6. Open a Pull Request
+
+### Development Guidelines
+
+- Follow the existing code style and patterns
+- Test your changes before submitting
+- Update documentation if needed
+- Keep commits focused and descriptive
 
 ## 📝 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🐛 Known Issues & Troubleshooting
+
+### Font Loading Issues
+
+If you encounter Google Fonts loading errors during build:
+- This typically occurs in environments with restricted internet access
+- Consider using local font files or fallback fonts for production builds
+- The application will still function properly with system fonts
+
+### Development Port
+
+The default development port is 3000. If you need to use a different port:
+```bash
+npm run dev -- -p 3001
+```
 
 ## 🙏 Acknowledgments
 
