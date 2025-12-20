@@ -50,7 +50,7 @@ const SingleUserPage = () => {
           </BreadcrumbItem>
           <BreadcrumbSeparator />
           <BreadcrumbItem>
-            <BreadcrumbPage>Karim Said</BreadcrumbPage>
+            <BreadcrumbPage>Hassan Said</BreadcrumbPage>
           </BreadcrumbItem>
         </BreadcrumbList>
       </Breadcrumb>
@@ -158,11 +158,11 @@ const SingleUserPage = () => {
               </div>
               <div className="flex items-center gap-2">
                 <span className="font-bold">Full Name:</span>
-                <span>John Doe</span>
+                <span>Hassan Said</span>
               </div>{" "}
               <div className="flex items-center gap-2">
                 <span className="font-bold">Email:</span>
-                <span>John.Doe@x.com</span>
+                <span>Hassan.Said@x.com</span>
               </div>{" "}
               <div className="flex items-center gap-2">
                 <span className="font-bold">Phone:</span>
